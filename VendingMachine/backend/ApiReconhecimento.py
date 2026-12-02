@@ -34,7 +34,8 @@ import requests
 # ==========================================
 BASE_DIR = Path(__file__).resolve().parent
 PROJETO_DIR = BASE_DIR.parent
-FRONTEND_DIR = PROJETO_DIR / "front-end"
+FRONTEND_DIR = PROJETO_DIR / "frontend"
+print(">>> FRONTEND_DIR:", FRONTEND_DIR, "| EXISTE:", os.path.exists(FRONTEND_DIR))
 DASHBOARD_DIR = PROJETO_DIR / "dashboard"
 ROSTOS_DIR = BASE_DIR / "rostosCadastrados"
 ROSTOS_DIR.mkdir(parents=True, exist_ok=True)
