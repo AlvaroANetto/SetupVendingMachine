@@ -1,0 +1,209 @@
+* { 
+    margin: 0; 
+    padding: 0; 
+    box-sizing: border-box; 
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; 
+}
+
+body { 
+    background-color: #F1F5F9; 
+    display: flex; 
+    flex-direction: column; 
+    align-items: center; 
+    justify-content: flex-start; 
+    min-height: 100vh; 
+    margin: 0; 
+}
+
+.header-empresa { 
+    background-color: #1E3A8A; 
+    width: 100%; 
+    padding: 18px 48px; 
+    color: white; 
+    text-align: left; 
+    font-weight: 700; 
+    letter-spacing: 1px; 
+    font-size: 1.3rem; 
+    text-transform: uppercase; 
+    box-shadow: 0px 2px 4px rgba(0, 0, 0, 0.05); 
+}
+
+/* Ajuste Mobile para a barra azul */
+@media (max-width: 640px) {
+    .header-empresa {
+        padding: 14px 20px;
+        font-size: 1.1rem;
+        text-align: center;
+    }
+}
+
+.main-content { 
+    flex-grow: 1; 
+    display: flex; 
+    flex-direction: column; 
+    align-items: center; 
+    justify-content: center; 
+    width: 100%; 
+    gap: 20px; 
+    padding: 30px 20px; 
+}
+
+/* Título */
+.titulo-scan { 
+    color: #0F172A; 
+    font-size: clamp(2.2rem, 4.5vw, 3.2rem); 
+    font-weight: 800; 
+    text-transform: uppercase; 
+    letter-spacing: -0.5px; 
+    margin: 0; 
+}
+
+/* Visor Otimizado */
+#visor { 
+    width: 100%; 
+    max-width: 520px; 
+    height: 75px;      
+    background-color: #FFFFFF; 
+    border: 3px solid #2563EB; 
+    border-radius: 50px; 
+    color: #0F172A; 
+    font-size: 36px;   
+    font-weight: 800; 
+    text-align: center; 
+    outline: none; 
+    box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.03), 0 0 15px rgba(37, 99, 235, 0.15); 
+}
+
+/* Mensagem de Erro Integrada */
+.mensagem-erro {
+    color: #EF4444;
+    font-size: 1.2rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    height: 25px; 
+    opacity: 0;
+    transform: translateY(-8px);
+    transition: all 0.2s ease-in-out;
+}
+
+.mensagem-erro.ativo {
+    opacity: 1;
+    transform: translateY(0);
+    animation: tremer 0.3s ease-in-out;
+}
+
+/* Estrutura do Teclado Otimizada */
+.teclado { 
+    display: flex; 
+    flex-direction: column; 
+    gap: 14px;        
+    width: 100%; 
+    max-width: 520px; 
+    align-items: center; 
+}
+
+.linha { 
+    display: flex; 
+    justify-content: center; 
+    gap: 14px;        
+    width: 100%; 
+}
+
+/* Botões numéricos */
+.linha button { 
+    flex: 1; 
+    background-color: #E2E8F0; 
+    color: #334155; 
+    border: 1px solid #CBD5E1; 
+    border-radius: 50px; 
+    height: 70px;     
+    font-size: 28px;  
+    font-weight: 800; 
+    text-transform: uppercase; 
+    cursor: pointer; 
+    transition: all 0.1s ease; 
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.05); 
+}
+
+.linha button:hover { 
+    background-color: #CBD5E1; 
+    color: #0F172A; 
+}
+
+.linha button:active { 
+    background-color: #94A3B8; 
+    transform: translateY(2px); 
+    box-shadow: none; 
+}
+
+/* Botão Apagar */
+.btn-apagar { 
+    background-color: #F59E0B !important; 
+    border-color: #D97706 !important; 
+    color: white !important; 
+    font-size: 28px !important; 
+}
+.btn-apagar:hover { background-color: #D97706 !important; }
+.btn-apagar:active { background-color: #B45309 !important; }
+
+/* Botão Limpar */
+.btn-limpar { 
+    background-color: #EF4444 !important; 
+    border-color: #DC2626 !important; 
+    color: white !important; 
+    font-size: 18px !important; 
+}
+.btn-limpar:hover { background-color: #DC2626 !important; }
+.btn-limpar:active { background-color: #B91C1C !important; }
+
+/* Linha de Ações */
+.linha-acoes {
+    gap: 18px !important; 
+    margin-top: 6px;
+}
+
+.linha-acoes button {
+    height: 65px !important; 
+    font-size: 18px !important;
+}
+
+/* Botão Voltar */
+.btn-voltar { 
+    background-color: #94A3B8 !important; 
+    border-color: #64748B !important;
+    color: white !important; 
+}
+.btn-voltar:hover { background-color: #64748B !important; }
+
+/* Botão Avançar */
+.btn-Avançar-Teclado {
+    background: linear-gradient(135deg, #2563EB 0%, #1D4ED8 100%) !important;
+    border-color: #1D4ED8 !important;
+    color: white !important;
+    box-shadow: 0px 4px 12px rgba(37, 99, 235, 0.2) !important;
+}
+.btn-Avançar-Teclado:hover {
+    background: linear-gradient(135deg, #1D4ED8 0%, #1E40AF 100%) !important;
+}
+
+@keyframes tremer {
+    0%, 100% { transform: translateX(0); }
+    25% { transform: translateX(-6px); }
+    75% { transform: translateX(6px); }
+}
+
+/* Adaptação de layout para telas menores; estilos originais preservados. */
+
+@media (max-width: 640px) {
+    .laranja, .top-bar, .header-empresa { flex-shrink: 0; flex-wrap: wrap; }
+    h1, .titulo, .titulo-scan, .title { max-width: 100%; text-align: center; overflow-wrap: break-word; }
+}
+
+@media (max-width: 640px) {
+    .titulo-scan { font-size: clamp(1.5rem, 6vw, 2.2rem); }
+    #visor { font-size: clamp(24px, 7vw, 36px); }
+    .linha { gap: 10px; }
+    .linha button { min-width: 0; }
+    .mensagem-erro { height: auto; min-height: 25px; text-align: center; max-width: 100%; font-size: 1rem; }
+}

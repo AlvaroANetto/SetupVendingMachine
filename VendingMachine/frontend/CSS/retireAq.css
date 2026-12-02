@@ -1,0 +1,108 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+
+body {
+    background-color: #F1F5F9; 
+    display: flex; 
+    flex-direction: column;
+    align-items: center;    
+    min-height: 100vh; 
+    margin: 0;
+}
+
+.laranja {
+    background-color: #1E3A8A; 
+    width: 100%;
+    padding: 18px 48px;
+    color: white;
+    font-weight: 700;
+    letter-spacing: 1px;
+    font-size: 1.3rem;
+    text-transform: uppercase;
+    box-shadow: 0px 2px 4px rgba(0, 0, 0, 0.05);
+
+    /* Alinhamento Flexbox para a logo e o texto */
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.logo-img {
+    height: 38px;
+    width: auto;
+    object-fit: contain;
+}
+
+/* Ajuste Mobile para a barra azul */
+@media (max-width: 640px) {
+    .laranja {
+        padding: 14px 20px;
+        font-size: 1.1rem;
+        justify-content: center;
+    }
+
+    .logo-img {
+        height: 30px;
+    }
+}
+
+.container {
+    background-color: #FFFFFF;
+    padding: 50px 40px;
+    border-radius: 16px;
+    box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.05), 0 8px 10px -6px rgba(0, 0, 0, 0.05);
+    text-align: center;
+    width: 90%;
+    max-width: 550px;
+    border: 1px solid #E2E8F0;
+    margin: auto 20px;
+}
+
+.texto-retirada {
+    font-size: 2.5rem;
+    font-weight: 800;
+    color: #0F172A;
+    margin-bottom: 20px;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+}
+
+.seta-animada {
+    font-size: 6rem;
+    color: #10B981; 
+    display: inline-block;
+    filter: drop-shadow(0 4px 12px rgba(16, 185, 129, 0.3));
+    animation: pulsar 1.5s infinite ease-in-out;
+}
+
+@keyframes pulsar {
+    0%, 100% {
+        transform: translateY(0);
+        opacity: 0.8;
+        filter: drop-shadow(0 4px 12px rgba(16, 185, 129, 0.3));
+    }
+    50% {
+        transform: translateY(15px);
+        opacity: 1;
+        filter: drop-shadow(0 6px 20px rgba(16, 185, 129, 0.5));
+    }
+}
+
+/* Adaptação de layout para telas menores; estilos originais preservados. */
+
+@media (max-width: 640px) {
+    .laranja, .top-bar, .header-empresa { flex-shrink: 0; flex-wrap: wrap; }
+    h1, .titulo, .titulo-scan, .title { max-width: 100%; text-align: center; overflow-wrap: break-word; }
+}
+
+@media (max-width: 640px) {
+    .container { padding: 36px 20px; }
+    .texto-retirada { font-size: clamp(1.6rem, 7vw, 2.5rem); }
+}
+@media (max-height: 480px) {
+    .container { margin-top: 24px; margin-bottom: 40px; }
+}

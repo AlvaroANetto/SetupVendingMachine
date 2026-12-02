@@ -1,0 +1,417 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+body {
+  background-color: #f2f1f5;
+  color: #ffffff;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.top-bar {
+  background-color: #120c80;
+  color: #ffffff;
+  padding: 12px 25px;
+  font-weight: 800;
+  font-size: 1.25rem;
+  letter-spacing: 1px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.top-status {
+  font-size: 0.85rem;
+  font-weight: 600;
+  padding: 4px 12px;
+  border-radius: 999px;
+  background-color: rgba(255, 255, 255, 0.15);
+}
+
+.top-status.online {
+  background-color: #16a34a;
+}
+
+.top-status.offline {
+  background-color: #dc2626;
+}
+
+/* Cabecalho */
+.header {
+  color: #000000;
+  text-align: center;
+  padding: 20px 30px 15px 30px;
+  position: relative;
+}
+
+.header h1 {
+  font-size: 2.1rem;
+  font-weight: 900;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.header-acoes {
+  position: absolute;
+  right: 30px;
+  top: 24px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.texto-atualizacao {
+  font-size: 0.9rem;
+  color: #444444;
+}
+
+.btn-atualizar {
+  background-color: #2d50d6;
+  color: #ffffff;
+  border: none;
+  padding: 7px 14px;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btn-atualizar:hover {
+  background-color: #1f3eb5;
+}
+
+/* Painel e Colunas */
+.painel {
+  display: flex;
+  gap: 20px;
+  padding: 0 30px 30px 30px;
+  flex: 1;
+  align-items: flex-start;
+}
+
+.coluna {
+  flex: 1;
+  min-width: 0;
+}
+
+.coluna-pedidos {
+  flex: 1.5;
+}
+
+.coluna-pequena {
+  width: 300px;
+  flex-shrink: 0;
+}
+
+.card-container {
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+}
+
+.card-espaco {
+  margin-bottom: 20px;
+}
+
+.header-card {
+  background-color: #2d50d6;
+  color: #ffffff;
+  padding: 12px 20px;
+  font-size: 1.45rem;
+  font-weight: 700;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header-pedidos-esq {
+  display: flex;
+  gap: 40px;
+}
+
+.header-centralizado {
+  justify-content: center;
+}
+
+.sub-usuario {
+  font-size: 0.95rem;
+  font-weight: 500;
+}
+
+.body-card {
+  background-color: #565656;
+  padding: 12px 16px;
+}
+
+.mensagem-vazia {
+  text-align: center;
+  color: #d4d4d4;
+  padding: 20px 10px;
+  font-size: 1rem;
+}
+
+/* Lista de Pedidos */
+.lista-pedidos {
+  max-height: 540px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+}
+
+.linha-pedido {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 0;
+  border-bottom: 1px solid #707070;
+  font-size: 1rem;
+}
+
+.info-pedido {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex: 1;
+  flex-wrap: wrap;
+}
+
+.nome-item {
+  font-size: 1.05rem;
+  font-weight: 600;
+  min-width: 115px;
+}
+
+.hora-item {
+  font-size: 0.88rem;
+  color: #d0d0d0;
+}
+
+.cod-usuario {
+  font-size: 0.85rem;
+  color: #e2e2e2;
+  text-align: right;
+}
+
+/* Lista de Estoque */
+.lista-estoque {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  background-color: #444444;
+  padding: 6px;
+}
+
+.item-estoque {
+  background-color: #565656;
+  padding: 26px 18px 34px 18px;
+  border-radius: 6px;
+  text-align: center;
+  position: relative;
+  min-height: 120px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.motor-tag {
+  position: absolute;
+  top: 8px;
+  left: 12px;
+  font-size: 0.78rem;
+  background-color: rgba(255, 255, 255, 0.14);
+  padding: 2px 8px;
+  border-radius: 4px;
+}
+
+.nome-estoque {
+  font-size: 1.4rem;
+  font-weight: 600;
+}
+
+.controles-estoque {
+  display: flex;
+  gap: 8px;
+}
+
+.btn-ajuste {
+  background-color: #3a3a3a;
+  color: #ffffff;
+  border: 1px solid #7a7a7a;
+  border-radius: 6px;
+  padding: 4px 12px;
+  font-size: 0.9rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.btn-ajuste:hover {
+  background-color: #2d50d6;
+  border-color: #2d50d6;
+}
+
+.status-estoque {
+  position: absolute;
+  bottom: 8px;
+  right: 12px;
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: #86efac;
+}
+
+.status-indisponivel {
+  color: #ff5c5c;
+}
+
+/* Valor Hoje */
+.valor-hoje {
+  font-size: 4.5rem;
+  font-weight: 800;
+  text-align: center;
+  padding: 22px 0;
+}
+
+/* Card ESP32 */
+.painel-esp32 {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.esp32-status-linha {
+  display: flex;
+  justify-content: center;
+}
+
+.badge-status {
+  padding: 5px 16px;
+  border-radius: 999px;
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+
+.badge-status.online {
+  background-color: #16a34a;
+}
+
+.badge-status.offline {
+  background-color: #dc2626;
+}
+
+.esp32-info {
+  font-size: 0.92rem;
+  background-color: #474747;
+  padding: 10px 12px;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.esp32-motores {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.titulo-motores {
+  font-size: 0.9rem;
+  color: #e0e0e0;
+  font-weight: 600;
+}
+
+.btn-motor {
+  background-color: #2d50d6;
+  color: #ffffff;
+  border: none;
+  padding: 10px 12px;
+  border-radius: 8px;
+  font-size: 0.92rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btn-motor:hover:not(:disabled) {
+  background-color: #1f3eb5;
+}
+
+.btn-motor:disabled {
+  opacity: 0.55;
+  cursor: wait;
+}
+
+.esp32-feedback {
+  font-size: 0.85rem;
+  min-height: 20px;
+  text-align: center;
+}
+
+.esp32-feedback.sucesso {
+  color: #86efac;
+}
+
+.esp32-feedback.erro {
+  color: #fca5a5;
+}
+
+.esp32-manual {
+  font-size: 0.82rem;
+  color: #d4d4d4;
+  border-top: 1px solid #6e6e6e;
+  padding-top: 8px;
+}
+
+.esp32-manual summary {
+  cursor: pointer;
+}
+
+.esp32-manual-form {
+  display: flex;
+  gap: 6px;
+  margin-top: 8px;
+}
+
+.esp32-manual-form input {
+  flex: 1;
+  padding: 6px 8px;
+  border-radius: 6px;
+  border: none;
+  font-size: 0.85rem;
+}
+
+.esp32-manual-form button {
+  background-color: #120c80;
+  color: #ffffff;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* Responsividade para tablets e telas menores */
+@media (max-width: 1050px) {
+  .header-acoes {
+    position: static;
+    justify-content: center;
+    margin-top: 10px;
+  }
+
+  .painel {
+    flex-direction: column;
+    padding: 0 16px 24px 16px;
+  }
+
+  .coluna,
+  .coluna-pedidos,
+  .coluna-pequena {
+    width: 100%;
+    flex: none;
+  }
+}

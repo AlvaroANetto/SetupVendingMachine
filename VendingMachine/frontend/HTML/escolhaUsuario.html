@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vexto EPIS - Usuário</title>
+    <link rel="stylesheet" href="../CSS/escolhaUsuario.css">
+</head>
+<body>
+
+    <header class="top-bar">
+        <img src="../FOTOS/logo_pequena.png" alt="Logo Vexto EPIS" class="logo-img">
+        <span class="logo-texto">Vexto EPIS</span>
+    </header>
+
+    <main class="content-container">
+        <h1 class="title">USUÁRIO</h1>
+
+        <div class="user-selection">
+            <div class="user-card" data-user-type="instrutor">
+                <div class="avatar-placeholder"></div>
+                <span class="user-label">Instrutor</span>
+            </div>
+
+            <div class="user-card" data-user-type="aluno">
+                <div class="avatar-placeholder"></div>
+                <span class="user-label">Aluno</span>
+            </div>
+        </div>
+
+        <button id="btnAvancar" class="btn-advance" disabled>
+            Avançar
+        </button>
+    </main>
+
+    <script src="../JS/config.js"></script>
+    <script src="../JS/escolhaUsuario.js"></script>
+</body>
+</html>

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vexto EPIS - QR Code</title>
+    <link rel="stylesheet" href="../CSS/qrcode.css">
+    <script src="https://unpkg.com/html5-qrcode" type="text/javascript"></script>
+</head>
+<body>
+
+    <div class="header-empresa">
+        <img src="../FOTOS/logo_pequena.png" alt="Logo Vexto EPIS" class="logo-img">
+        <span class="logo-texto">Vexto EPIS</span>
+    </div>
+
+    <div class="main-content">
+        <h1 class="titulo-scan">ESCANEAR QR CODE</h1>
+
+        <div class="qr-box" id="reader"></div>
+        <p id="status-qr" style="margin-top:12px;font-weight:600;text-align:center;">
+            Posicione seu crachá em frente à câmera
+        </p>
+
+        <div class="container-botoes">
+            <button id="btnAvançar" class="btn-Avançar" type="button">Confirmar</button>
+            <button id="btnEsqueceu" class="esqueceu-cracha" type="button">Esqueceu seu crachá?</button>
+        </div>
+    </div>
+
+    <script src="../JS/config.js"></script>
+    <script src="../JS/qrcode.js"></script>
+</body>
+</html>

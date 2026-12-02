@@ -1,0 +1,227 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+
+body, .body {
+    background-color: #F1F5F9; 
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* Header reduzido para a altura padrão */
+.laranja {
+    background-color: #1E3A8A; 
+    width: 100%;
+    padding: 18px 48px;
+    color: white;
+    font-weight: 700;
+    letter-spacing: 1px;
+    font-size: 1.3rem;
+    text-transform: uppercase;
+    box-shadow: 0px 2px 4px rgba(0, 0, 0, 0.05);
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.logo-img {
+    height: 38px;
+    width: auto;
+    object-fit: contain;
+}
+
+@media (max-width: 640px) {
+    .laranja {
+        padding: 14px 20px;
+        font-size: 1.1rem;
+        justify-content: center;
+    }
+
+    .logo-img {
+        height: 30px;
+    }
+}
+
+/* Container principal */
+.container-carrinho {
+    width: 100%;
+    max-width: 950px;
+    padding: 40px 24px;
+    display: flex;
+    flex-direction: column;
+}
+
+h1 {
+    text-align: center;
+    color: #0F172A;
+    font-size: clamp(2.2rem, 4vw, 3.2rem);
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: -0.5px;
+    margin-bottom: 35px;
+}
+
+#lista-confirmacao {
+    display: flex;
+    flex-direction: column;
+    max-height: 58vh; 
+    overflow-y: auto; 
+    padding-right: 8px; 
+    margin-bottom: 25px;
+}
+
+#lista-confirmacao::-webkit-scrollbar {
+    width: 8px;
+}
+
+#lista-confirmacao::-webkit-scrollbar-thumb {
+    background-color: #CBD5E1;
+    border-radius: 4px;
+}
+
+/* Card do produto com tamanhos reajustados */
+.item-confirmado {
+    background-color: #FFFFFF;
+    color: #0F172A; 
+    padding: 24px 32px;
+    border-radius: 24px;
+    margin-bottom: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border: 1px solid #E2E8F0;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.03);
+    flex-shrink: 0;
+}
+
+.bloco-item-info {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+}
+
+.foto-confirmada {
+    width: 125px;
+    height: 125px;
+    object-fit: contain;
+    border-radius: 18px;
+    border: 1px solid #E2E8F0;
+    padding: 10px;
+    background-color: #FAFAFA;
+    box-shadow: 0px 2px 6px rgba(0, 0, 0, 0.04);
+}
+
+.nome-confirmado {
+    font-size: clamp(1.4rem, 2.2vw, 1.8rem);
+    font-weight: 800;
+    color: #0F172A;
+}
+
+.qtd-confirmada {
+    background-color: #10B981;
+    color: white;
+    padding: 12px 28px;
+    border-radius: 50px;
+    font-size: clamp(1.1rem, 1.6vw, 1.3rem);
+    font-weight: 700;
+    box-shadow: 0px 3px 10px rgba(16, 185, 129, 0.25);
+}
+
+/* Caixa dos botões com tamanhos padronizados */
+.caixa-botoes {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 15px;
+    gap: 20px;
+    width: 100%;
+}
+
+.link-voltar {
+    flex: 1;
+    display: flex;
+    text-decoration: none;
+}
+
+.btn-principal, .btn-secundario {
+    border: none;
+    padding: 20px 30px;
+    border-radius: 50px;
+    font-weight: 800;
+    font-size: clamp(1rem, 1.8vw, 1.25rem);
+    cursor: pointer;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: all 0.2s ease;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.btn-principal {
+    flex: 1.2;
+    background: linear-gradient(135deg, #2563EB 0%, #1D4ED8 100%);
+    color: white;
+    box-shadow: 0px 4px 14px rgba(37, 99, 235, 0.3);
+}
+
+.btn-principal:hover {
+    background: linear-gradient(135deg, #1D4ED8 0%, #1E40AF 100%);
+    box-shadow: 0px 6px 20px rgba(29, 78, 216, 0.4);
+    transform: translateY(-2px);
+}
+
+.btn-secundario {
+    flex: 1;
+    background-color: #E2E8F0;
+    color: #475569;
+    border: 1px solid #CBD5E1;
+}
+
+.btn-secundario:hover {
+    background-color: #CBD5E1;
+    color: #334155;
+    transform: translateY(-2px);
+}
+
+@media (max-width: 640px) {
+    .container-carrinho {
+        padding: 20px 12px;
+    }
+
+    .foto-confirmada {
+        width: 85px;
+        height: 85px;
+    }
+
+    .item-confirmado {
+        padding: 16px 20px;
+    }
+
+    .caixa-botoes {
+        flex-direction: column;
+        gap: 12px;
+    }
+}
+
+/* Adaptação de layout para telas menores; estilos originais preservados. */
+
+@media (max-width: 640px) {
+    .laranja, .top-bar, .header-empresa { flex-shrink: 0; flex-wrap: wrap; }
+    h1, .titulo, .titulo-scan, .title { max-width: 100%; text-align: center; overflow-wrap: break-word; }
+}
+
+@media (max-width: 640px) {
+    h1 { font-size: clamp(1.6rem, 6vw, 2.2rem); }
+    .item-confirmado { flex-wrap: wrap; gap: 16px; padding: 16px; }
+    .bloco-item-info { min-width: 0; flex: 1 1 100%; gap: 16px; }
+    .foto-confirmada { flex-shrink: 0; }
+    .nome-confirmado { min-width: 0; overflow-wrap: anywhere; font-size: clamp(1.1rem, 4vw, 1.4rem); }
+    .qtd-confirmada { max-width: 100%; padding: 10px 20px; overflow-wrap: anywhere; }
+    .link-voltar, .btn-principal, .btn-secundario { min-width: 0; }
+}

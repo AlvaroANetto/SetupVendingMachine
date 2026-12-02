@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Painel de Produção - VEXTO EPI</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="top-bar">
+    <span>VEXTO EPI</span>
+    <span class="top-status" id="status-servidor">Conectando...</span>
+  </div>
+
+  <div class="header">
+    <h1>PAINEL DE PRODUÇÃO</h1>
+    <div class="header-acoes">
+      <span id="ultima-atualizacao" class="texto-atualizacao">Atualizando...</span>
+      <button type="button" id="btn-atualizar" class="btn-atualizar">Atualizar</button>
+    </div>
+  </div>
+
+  <div class="painel">
+
+    <!-- Coluna 1: Pedidos -->
+    <div class="coluna card-container coluna-pedidos">
+      <div class="header-card">
+        <div class="header-pedidos-esq">
+          <span>Pedidos</span>
+          <span>Horários</span>
+        </div>
+        <span class="sub-usuario">Usuário</span>
+      </div>
+      <div class="body-card lista-pedidos" id="lista-pedidos">
+        <p class="mensagem-vazia">Carregando pedidos...</p>
+      </div>
+    </div>
+
+    <!-- Coluna 2: Estoque -->
+    <div class="coluna card-container">
+      <div class="header-card header-centralizado">
+        Estoque
+      </div>
+      <div class="lista-estoque" id="lista-estoque">
+        <p class="mensagem-vazia">Carregando estoque...</p>
+      </div>
+    </div>
+
+    <!-- Coluna 3: Pedidos Hoje + Controle da ESP32 -->
+    <div class="coluna-pequena">
+      <div class="card-container card-espaco">
+        <div class="header-card header-centralizado">
+          Pedidos hoje
+        </div>
+        <div class="body-card valor-hoje" id="qtd-hoje">
+          --
+        </div>
+      </div>
+
+      <div class="card-container">
+        <div class="header-card header-centralizado">
+          Máquina (ESP32)
+        </div>
+        <div class="body-card painel-esp32">
+          <div class="esp32-status-linha">
+            <span class="badge-status offline" id="esp32-badge">Verificando...</span>
+          </div>
+          <div class="esp32-info">
+            <div><strong>IP:</strong> <span id="esp32-ip">--</span></div>
+            <div><strong>Sinal Wi-Fi:</strong> <span id="esp32-rssi">--</span></div>
+          </div>
+
+          <div class="esp32-motores">
+            <span class="titulo-motores">Testar motores:</span>
+            <button type="button" class="btn-motor" data-motor="1">Motor 1 — Óculos</button>
+            <button type="button" class="btn-motor" data-motor="2">Motor 2 — Luva</button>
+            <button type="button" class="btn-motor" data-motor="3">Motor 3 — Protetor</button>
+          </div>
+          <div id="esp32-feedback" class="esp32-feedback"></div>
+
+          <details class="esp32-manual">
+            <summary>Definir IP manual (plano C)</summary>
+            <div class="esp32-manual-form">
+              <input type="text" id="input-ip-esp32" placeholder="Ex.: 192.168.0.50">
+              <button type="button" id="btn-salvar-ip">Salvar</button>
+            </div>
+          </details>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vexto EPIS - Reconhecimento Facial</title>
+    <link rel="stylesheet" href="../CSS/facial.css">
+</head>
+<body>
+
+    <header class="header-empresa">
+        <img src="../FOTOS/logo_pequena.png" alt="Logo Vexto EPIS" class="logo-img">
+        <span class="logo-texto">Vexto EPIS</span>
+    </header>
+
+    <main class="main-content">
+        <h1 class="titulo-scan">Reconhecimento Facial</h1>
+
+        <div class="camera-box">
+            <video id="webcam" autoplay playsinline muted></video>
+            <div class="face-overlay"></div>
+            <div class="scan-line"></div>
+        </div>
+
+        <div class="status-instrucao" id="status-instrucao">
+            Posicione o rosto dentro da área indicada para confirmar a retirada
+        </div>
+
+        <div class="container-botoes">
+            <button type="button" class="esqueceu-cracha" onclick="usarTeclado()">Usar CPF</button>
+            <button type="button" id="btn-capturar" class="btn-Avançar" onclick="capturarEAvancar()">Capturar</button>
+        </div>
+    </main>
+
+    <script src="../JS/config.js"></script>
+    <script src="../JS/facial.js"></script>
+</body>
+</html>
